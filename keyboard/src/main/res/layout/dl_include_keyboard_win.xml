@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_keyboard_win"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="←"
+            app:dl_keyboard_code="@integer/key_symbol_2034" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="↑"
+            app:dl_keyboard_code="@integer/key_symbol_2036" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="↓"
+            app:dl_keyboard_code="@integer/key_symbol_2037" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="→"
+            app:dl_keyboard_code="@integer/key_symbol_2035" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="ESC"
+            app:dl_keyboard_code="@integer/key_symbol_3001" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_ctrl_l"
+            style="@style/KBBase"
+            android:text="CTRL(L)"
+            app:dl_keyboard_code="@integer/key_symbol_3002" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_ctrl_r"
+            style="@style/KBBase"
+            android:text="CTRL(R)"
+            app:dl_keyboard_code="@integer/key_symbol_3003" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_language"
+            app:dl_keyboard_code="@integer/key_symbol_1018" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="SHIFT(L)"
+            app:dl_keyboard_code="@integer/key_symbol_3004" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="SHIFT(R)"
+            app:dl_keyboard_code="@integer/key_symbol_3005" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_alt_l"
+            style="@style/KBBase"
+            android:text="ALT(L)"
+            app:dl_keyboard_code="@integer/key_symbol_3006" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_alt_r"
+            style="@style/KBBase"
+            android:text="ALT(R)"
+            app:dl_keyboard_code="@integer/key_symbol_3007" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="TAB"
+            app:dl_keyboard_code="@integer/key_symbol_tab" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="WIN"
+            app:dl_keyboard_code="@integer/key_symbol_3009" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="HOME"
+            app:dl_keyboard_code="@integer/key_symbol_3010" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_win_previous"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_upturning"
+            app:dl_keyboard_code="@integer/key_upturning" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="END"
+            app:dl_keyboard_code="@integer/key_symbol_3011" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="PRTSC"
+            app:dl_keyboard_code="@integer/key_symbol_3012" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="SCRLK"
+            app:dl_keyboard_code="@integer/key_symbol_3013" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="PAUSE"
+            app:dl_keyboard_code="@integer/key_symbol_3014" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="INS"
+            app:dl_keyboard_code="@integer/key_symbol_3015" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="DEL"
+            app:dl_keyboard_code="@integer/key_symbol_3016" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="PGUP"
+            app:dl_keyboard_code="@integer/key_symbol_3017" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_win_next"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_page_down"
+            app:dl_keyboard_code="@integer/key_page_down" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="PGDN"
+            app:dl_keyboard_code="@integer/key_symbol_3018" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F1"
+            app:dl_keyboard_code="@integer/key_symbol_F1" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F2"
+            app:dl_keyboard_code="@integer/key_symbol_F2" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F3"
+            app:dl_keyboard_code="@integer/key_symbol_F3" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F4"
+            app:dl_keyboard_code="@integer/key_symbol_F4" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F5"
+            app:dl_keyboard_code="@integer/key_symbol_F5" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F6"
+            app:dl_keyboard_code="@integer/key_symbol_F6" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_win_return"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_return"
+            app:dl_keyboard_code="@integer/key_win_back" />
+    </LinearLayout>
+</LinearLayout>

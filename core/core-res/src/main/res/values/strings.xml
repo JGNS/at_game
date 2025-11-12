@@ -1,0 +1,100 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">西瓜云游</string>
+    <string name="default_loading">加载中...</string>
+    <string name="base_app_exit_one_more_press">再按一次退出程序</string>
+    <string name="queue_total_num" tools:ignore="ExtraTranslation">共有%d人</string>
+    <string name="game_operation_mode">游戏按键模式</string>
+
+    <string name="login_agreement">我已阅读并同意《用户协议》及《隐私政策》</string>
+
+    <string name="login_privacy_agreement">《隐私政策》</string>
+    <string name="login_user_agreement">《用户协议》</string>
+    <string name="error_phone_number">请输入正确的手机号码</string>
+    <string name="error_code_number">请输入正确的验证码</string>
+    <string name="tips_read_user_agreement">请阅读并勾选用户协议</string>
+    <string name="success_login">登录成功</string>
+    <string name="get_code">获取验证码</string>
+    <string name="input_code_count_down">%d秒后重新获取验证码</string>
+    <string name="input_code_count_down1">%ds重新获取</string>
+    <string name="sms_send_success">验证码发送成功</string>
+    <string name="sms_send_failed">验证码发送失败，请重试</string>
+
+    <string name="new_cd_key_get_success">领取成功</string>
+    <string name="new_cd_key_get_failed">领取失败</string>
+    <string name="key_transparency">按键透明度</string>
+
+    <string name="touch_feedback">触控反馈</string>
+    <string name="hide_keyboard">隐藏按键</string>
+    <string name="equipment_operation_mode">手机触控模式</string>
+    <string name="view_operation_demonstration"><u>查看操作演示</u></string>
+    <string name="mouse_sensitivity">鼠标灵敏度</string>
+
+    <string name="fps">FPS</string>
+    <string name="clarity">清晰度</string>
+    <string name="resolution">分辨率</string>
+    <string name="picture_size">画面尺寸</string>
+
+    <string name="svip">SVIP</string>
+    <string name="vip">VIP</string>
+    <string name="mouse_show">鼠标显示</string>
+
+    <string name="dismount">下机结算</string>
+
+    <string name="cancel">取消</string>
+    <string name="wheel_clean">清空</string>
+    <string name="wheel_confirm">确定</string>
+    <string name="exchange_coin">确认兑换</string>
+
+    <string name="privacy_authorization_title">欢迎使用%sAPP</string>
+<!--    <string name="privacy_authorization_message">您需要同意本隐私政策才能继续使用%s。若您不同意本隐私政策，很遗憾我们将不能为您提供服务。</string>-->
+    <string name="personalized_content_recommendation_des_first">个性化内容推荐是指APP基于收集的信息，向您进行定\n制化内容的展示，譬如在云游戏->推荐展示和你相关度\n更高的内容。你可前往【我的-设置-个性化内容推荐】\n进行管理设置。</string>
+    <string name="personalized_content_recommendation_des_second">您有权自行控制和决策是否使用个性化内容及广告推\n荐，如果您不希望被推荐个性化的内容，可通过本业设\n置关闭“个性化内容及广告推荐”。</string>
+    <string name="personalized_content_recommendation_des_third">当您选择关闭个性化内容推荐后，我们将基于整体的内\n容热度等非个性化因素向您展示内容，您可能会看到不\n感兴趣甚至不喜欢的内容。</string>
+
+    <string name="cancel_account_submit_tips_first">注销%s服务账号</string>
+    <string name="cancel_account_submit_tips_second">以下数据一旦注销将无法恢复，请谨慎操作</string>
+    <string name="cancel_account_submit_tips_third">服务数据包括产品保存的资料，以及开启的相应权限及\n服务 \n\n• 您的点赞、收藏、预约、评分、评论、回复内容 \n\n• 您的历史安装记录、登录信息、搜索记录、授权历史\n和其他缓存内容</string>
+    <string name="confirm_cancel_account">确认注销</string>
+
+    <string name="got_it">我知道了</string>
+    <string name="withdrawal_of_application">撤回申请</string>
+
+    <string name="account_cancellation">账号注销</string>
+    <string name="exit_app_again_press">再按一次退出程序</string>
+
+    <string name="cancel_account_submitted_tips_first">亲爱的用户您好，您的账号 %s 注销申请已提交，请等待审核结果，审核周期预计7-10个工作日，审核状态可在当前页面查看</string>
+    <string name="withdraw_cancellation_application_failed">撤销注销申请失败</string>
+
+    <string name="authentication_input_remarks_2_cd">提交表示已了解并同意实名认证注意事项</string>
+    <string name="authentication_content">为响应《关于防止未成年人沉迷网络游戏的通知》，未实名认证用户功能使用将受限，请你尽快实名认证\n畅玩%s。</string>
+    <string name="authentication_content_text">根据《国家新闻出版署关于防止未成年人防沉迷网络游戏的通知》，%s推出青少年防沉迷模式。请尽快完成实名认证鉴权，获的更多游戏时长及权益。</string>
+<!--    <string name="authentication_content_tips">根据《国家新闻出版署关于防止未成年\n人防沉迷网络游戏的通知》，%s推出青少年防沉迷模式。请尽快完成\n实名认证鉴权，获的更多游戏时长及权\n益。</string>-->
+
+    <string name="input_config_name">请输入配置名称</string>
+    <string name="save_success">保存成功</string>
+    <string name="save_failed">保存失败</string>
+    <string name="upload_success">上传成功</string>
+    <string name="upload_failed">上传失败</string>
+    <string name="enter_config_name">请输入配置名称</string>
+
+    <string name="search">搜索</string>
+
+    <string name="app_version">当前版本: V%s</string>
+    <string name="company_url_title">官方网站：%s</string>
+    <string name="company_phone_title">客服热线：%s</string>
+    <string name="company_qq_title">官方QQ号：%s</string>
+    <string name="company_wx_title">官方微信：%s</string>
+    <string name="company_tel_title">官方电话：%s</string>
+    <string name="qq_group_number">QQ群号：%s</string>
+    <string name="add_qq_group_failed">加群失败, 请检查是否安装QQ</string>
+
+    <string name="game_service_agreement">%s戏许可及服务协议</string>
+    <string name="game_privacy_agreement">隐私保护指引</string>
+    <string name="register_version">备案号：琼ICP备2023013225号-2A</string>
+    <string name="auth_cancel">授权取消</string>
+    <string name="auth_denied">授权拒绝</string>
+    <string name="weixin_login_failed">微信登录失败</string>
+    <string name="qq_login_failed">QQ登录失败</string>
+
+
+</resources>

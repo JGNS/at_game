@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/insufficient_balance_lock_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <ImageView
+        android:id="@+id/image_view_background"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--   添加一个蒙版   -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/color_80_black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/iv_lock"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:src="@mipmap/img_insufficient_balance_lock"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_lock_title"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.17" />
+
+    <TextView
+        android:id="@+id/tv_lock_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:text="时长已用完，已自动锁机"
+        android:textColor="@color/color_888888"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_lock"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_lock"
+        app:layout_constraintTop_toTopOf="@id/iv_lock" />
+
+    <com.noober.background.view.BLTextView
+        android:id="@+id/btn_get_off"
+        android:layout_width="82.5dp"
+        android:layout_height="37dp"
+        android:layout_marginEnd="27.5dp"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:text="下机"
+        android:textColor="@color/color_888888"
+        android:textSize="12sp"
+        app:bl_corners_radius="18.5dp"
+        app:bl_stroke_color="@color/color_25_white"
+        app:bl_stroke_width="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn_pay"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.noober.background.view.BLTextView
+        android:id="@+id/btn_pay"
+        android:layout_width="170dp"
+        android:layout_height="37dp"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:text="立即充值"
+        android:textColor="@color/black"
+        android:textSize="12sp"
+        app:bl_corners_radius="18.5dp"
+        app:bl_solid_color="@color/color_f9d64a"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_get_off" />
+
+    <ImageView
+        android:id="@+id/image_view_center"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:background="@mipmap/img_insufficient_balance_lock_center_bg"
+        app:layout_constraintDimensionRatio="56:20"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_lock"
+        app:layout_constraintWidth_percent="0.4" />
+
+    <TextView
+        android:id="@+id/text_view_center_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="本次游玩内容已存档, 充值后永久保存"
+        android:textColor="@color/color_f9d64a"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toTopOf="@id/text_view_center_count_down"
+        app:layout_constraintEnd_toEndOf="@id/image_view_center"
+        app:layout_constraintStart_toStartOf="@id/image_view_center"
+        app:layout_constraintTop_toTopOf="@id/image_view_center"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <TextView
+        android:id="@+id/text_view_center_count_down"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@id/image_view_center"
+        app:layout_constraintEnd_toEndOf="@id/image_view_center"
+        app:layout_constraintStart_toStartOf="@id/image_view_center"
+        app:layout_constraintTop_toBottomOf="@id/text_view_center_message" />
+
+    <androidx.legacy.widget.Space
+        android:id="@+id/space_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="10dp"
+        app:layout_constraintBottom_toTopOf="@id/btn_pay"
+        app:layout_constraintEnd_toEndOf="@id/btn_pay"
+        app:layout_constraintStart_toStartOf="@id/btn_pay" />
+
+    <com.noober.background.view.BLTextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="7dp"
+        android:text="低至¥0.025/小时"
+        android:textColor="@color/white"
+        app:bl_corners_bottomLeftRadius="0dp"
+        app:bl_corners_bottomRightRadius="7dp"
+        app:bl_corners_topLeftRadius="7dp"
+        app:bl_corners_topRightRadius="7dp"
+        app:bl_gradient_angle="45"
+        app:bl_gradient_endColor="#FF2CD0"
+        app:bl_gradient_startColor="#FF641E"
+        app:layout_constraintStart_toStartOf="@id/space_tag"
+        app:layout_constraintTop_toTopOf="@id/space_tag" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

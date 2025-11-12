@@ -1,0 +1,5 @@
+/**
+ * 快手分包SDK
+ */
+configurations.maybeCreate("default")
+artifacts.add("default", file('channelsdk-0.2.2.aar'))

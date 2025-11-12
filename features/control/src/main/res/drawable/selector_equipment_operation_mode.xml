@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/shape_equipment_operation_mode" android:state_selected="false" />
+    <item android:drawable="@mipmap/setting_button_long_selection" android:state_selected="true" />
+
+</selector>

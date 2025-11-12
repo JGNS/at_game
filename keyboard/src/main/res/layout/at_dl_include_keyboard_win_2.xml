@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_keyboard_win_2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F7"
+            app:dl_keyboard_code="@integer/key_symbol_F7" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F8"
+            app:dl_keyboard_code="@integer/key_symbol_F8" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F9"
+            app:dl_keyboard_code="@integer/key_symbol_F9" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F10"
+            app:dl_keyboard_code="@integer/key_symbol_F10" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F11"
+            app:dl_keyboard_code="@integer/key_symbol_F11" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="F12"
+            app:dl_keyboard_code="@integer/key_symbol_F12" />
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="7.0" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_language"
+            app:dl_keyboard_code="@integer/key_symbol_1018" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49.0" />
+
+        <com.antong.keyboard.Keyboard
+            android:id="@+id/kb_win_2_previous"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_upturning"
+            app:dl_keyboard_code="@integer/key_upturning" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49.0" />
+
+        <com.antong.keyboard.Keyboard
+            android:id="@+id/kb_win_2_next"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_page_down"
+            app:dl_keyboard_code="@integer/key_page_down" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49.0" />
+
+        <com.antong.keyboard.Keyboard
+            android:id="@+id/kb_win_2_return"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_return"
+            app:dl_keyboard_code="@integer/key_win_back" />
+    </LinearLayout>
+</LinearLayout>

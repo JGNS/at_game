@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_keyboard_symbol"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="`"
+            app:dl_keyboard_code="@integer/key_symbol_1" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="~"
+            app:dl_keyboard_code="@integer/key_symbol_2" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="!"
+            app:dl_keyboard_code="@integer/key_symbol_3" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="\@"
+            app:dl_keyboard_code="@integer/key_symbol_4" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="\#"
+            app:dl_keyboard_code="@integer/key_symbol_5" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="\?"
+            app:dl_keyboard_code="@integer/key_symbol_6" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="%"
+            app:dl_keyboard_code="@integer/key_symbol_7" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_language"
+            app:dl_keyboard_code="@integer/key_symbol_8" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="^"
+            app:dl_keyboard_code="@integer/key_symbol_9" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="&amp;"
+            app:dl_keyboard_code="@integer/key_symbol_10" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="*"
+            app:dl_keyboard_code="@integer/key_symbol_11" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="("
+            app:dl_keyboard_code="@integer/key_symbol_12" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text=")"
+            app:dl_keyboard_code="@integer/key_symbol_13" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="-"
+            app:dl_keyboard_code="@integer/key_symbol_14" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="="
+            app:dl_keyboard_code="@integer/key_symbol_15" />
+
+        <com.antong.keyboard.Keyboard
+            android:id="@+id/kb_symbol_previous"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_upturning"
+            app:dl_keyboard_code="@integer/key_upturning" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="_"
+            app:dl_keyboard_code="@integer/key_symbol_16" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="+"
+            app:dl_keyboard_code="@integer/key_symbol_17" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="["
+            app:dl_keyboard_code="@integer/key_symbol_18" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="]"
+            app:dl_keyboard_code="@integer/key_symbol_19" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="{"
+            app:dl_keyboard_code="@integer/key_symbol_20" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="}"
+            app:dl_keyboard_code="@integer/key_symbol_21" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="\\"
+            app:dl_keyboard_code="@integer/key_symbol_22" />
+
+        <com.antong.keyboard.Keyboard
+            android:id="@+id/kb_symbol_next"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_page_down"
+            app:dl_keyboard_code="@integer/key_page_down" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="|"
+            app:dl_keyboard_code="@integer/key_symbol_23" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text=";"
+            app:dl_keyboard_code="@integer/key_symbol_24" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text=":"
+            app:dl_keyboard_code="@integer/key_symbol_25" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="'"
+            app:dl_keyboard_code="@integer/key_symbol_26" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="&quot;"
+            app:dl_keyboard_code="@integer/key_symbol_27" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text=","
+            app:dl_keyboard_code="@integer/key_symbol_28" />
+
+        <com.antong.keyboard.Keyboard
+            style="@style/KBBase"
+            android:text="."
+            app:dl_keyboard_code="@integer/key_symbol_29" />
+
+        <com.antong.keyboard.Keyboard
+            android:id="@+id/kb_symbol_return"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_return"
+            app:dl_keyboard_code="@integer/key_win_back" />
+    </LinearLayout>
+</LinearLayout>

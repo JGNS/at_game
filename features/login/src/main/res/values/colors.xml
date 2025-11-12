@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gradientPrimaryStart">#F9CF35</color>
+    <color name="gradientPrimaryEnd">#FEE277</color>
+    <color name="gradientSecondaryStart">#F78765</color>
+    <color name="gradientSecondaryEnd">#FE4D6B</color>
+    <color name="color_gray_bfc2c5">#bfc2c5</color>
+
+    <color name="driver">#EEEEEE</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="yello">#FFFF00</color>
+    <color name="primaryBtnTxtColor">#222222</color>
+    <color name="color_fff2b1">#FFF2B1</color>
+    <color name="color_45d7ad">#45D7AD</color>
+</resources>

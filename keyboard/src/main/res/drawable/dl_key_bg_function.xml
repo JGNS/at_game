@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:bottom="2.0dp"
+        android:left="2.0dp"
+        android:right="2.0dp"
+        android:top="2.0dp">
+        <selector>
+            <item android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/dl_key_press" />
+                    <corners android:radius="5.0dp" />
+                    <stroke
+                        android:width="0.6dp"
+                        android:color="@color/dl_key_function_stroke" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/dl_key_function_normal" />
+                    <corners android:radius="5.0dp" />
+                    <stroke
+                        android:width="0.6dp"
+                        android:color="@color/dl_key_function_stroke" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</layer-list>

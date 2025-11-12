@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:background="#121212">
+
+    <ImageView
+        android:id="@+id/iv_tag"
+        android:layout_width="3dp"
+        android:layout_height="20dp"
+        android:layout_gravity="center_vertical"
+        android:background="#6DEF79" />
+
+    <TextView
+        android:id="@+id/text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:maxLines="1"
+        android:textColor="#6DEF79"
+        android:textSize="12sp" />
+</FrameLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.noober.background.view.BLLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    app:bl_corners_radius="12dp"
+    app:bl_solid_color="@color/white">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:textColor="#3C3C3C"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tv_bounce"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="25dp"
+        android:gravity="center"
+        android:paddingHorizontal="29.5dp"
+        android:textColor="#646464"
+        android:textSize="15sp" />
+
+    <CheckBox
+        android:id="@+id/check_box"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:background="@color/transparent"
+        android:text="此游戏不再提示"
+        android:buttonTint="@color/color_00daab"
+        android:textColor="@color/color_87"
+        android:textSize="13sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="20dp"
+        android:paddingBottom="20dp">
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/btn_cancel"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="7.5dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="取消"
+            android:textColor="#878787"
+            app:bl_corners_radius="12dp"
+            app:bl_stroke_color="#9E9E9E"
+            app:bl_stroke_width="1dp" />
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/btn_sure"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="7.5dp"
+            android:layout_marginEnd="20dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="开始游戏"
+            android:textColor="#0D0D0D"
+            app:bl_corners_radius="12dp"
+            app:bl_solid_color="#F9DD4A" />
+    </LinearLayout>
+</com.noober.background.view.BLLinearLayout>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_keyboard_symbol_2"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="&lt;"
+            app:dl_keyboard_code="@integer/key_symbol_30" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text=">"
+            app:dl_keyboard_code="@integer/key_symbol_31" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="/"
+            app:dl_keyboard_code="@integer/key_symbol_32" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="$"
+            app:dl_keyboard_code="@integer/key_symbol_33" />
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="21.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_language"
+            app:dl_keyboard_code="@integer/key_symbol_language" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_symbol_2_previous"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_upturning"
+            app:dl_keyboard_code="@integer/key_upturning" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_symbol_2_next"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_page_down"
+            app:dl_keyboard_code="@integer/key_page_down" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="49.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_symbol_2_return"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_return"
+            app:dl_keyboard_code="@integer/key_symbol_return" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,2 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file('open_sdk_3.5.15.6_r972e71b_lite.jar'))

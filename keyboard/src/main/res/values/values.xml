@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="char123">123</string>
+    <string name="char_123">{</string>
+    <string name="char_124">|</string>
+    <string name="char_125">}</string>
+    <string name="char_126">~</string>
+    <string name="char_300">换行</string>
+    <string name="char_33">!</string>
+    <string name="char_34">\"</string>
+    <string name="char_35">\#</string>
+    <string name="char_36">$</string>
+    <string name="char_37">%</string>
+    <string name="char_38">&amp;</string>
+    <string name="char_39">\'</string>
+    <string name="char_40">(</string>
+    <string name="char_41">)</string>
+    <string name="char_42">*</string>
+    <string name="char_43">+</string>
+    <string name="char_44">,</string>
+    <string name="char_45">-</string>
+    <string name="char_46">.</string>
+    <string name="char_47">/</string>
+    <string name="char_58">:</string>
+    <string name="char_59">;</string>
+    <string name="char_60">&lt;</string>
+    <string name="char_61">=</string>
+    <string name="char_62">></string>
+    <string name="char_63">\?</string>
+    <string name="char_64">\@</string>
+    <string name="char_91">[</string>
+    <string name="char_92">\\</string>
+    <string name="char_93">]</string>
+    <string name="char_94">^</string>
+    <string name="char_95">_</string>
+    <string name="char_96">`</string>
+    <string name="char_abc">ABC</string>
+    <string name="char_bigPoint">·</string>
+    <string name="char_pound">£</string>
+    <string name="char_renmingbi">¥</string>
+    <string name="keyboardview_keycode_alt">Alt</string>
+    <string name="keyboardview_keycode_cancel">Cancel</string>
+    <string name="keyboardview_keycode_delete">Delete</string>
+    <string name="keyboardview_keycode_done">Done</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_mode_change">Mode change</string>
+    <string name="keyboardview_keycode_shift">Shift</string>
+    <string name="strsign1">\\</string>
+    <string name="strsign2">\"</string>
+    <declare-styleable name="KeyboardViewInternal">
+        <!-- Default KeyboardView style.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_keyboardViewStyle"/>
+        <!-- Image for the key. This image needs to be a StateListDrawable, with the following
+             possible states: normal, pressed, checkable, checkable+pressed, checkable+checked,
+             checkable+checked+pressed.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_keyBackground"/>
+        <!-- Size of the text for character keys.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension" name="tcg_keyTextSize"/>
+        <!-- Size of the text for custom keys with some text and no icon.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension" name="tcg_labelTextSize"/>
+        <!-- Color to use for the label in a key.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="color" name="tcg_keyTextColor"/>
+        <!-- Layout resource for key press feedback.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_keyPreviewLayout"/>
+        <!-- Vertical offset of the key press feedback from the key.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension" name="tcg_keyPreviewOffset"/>
+        <!-- Height of the key press feedback popup.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension" name="tcg_keyPreviewHeight"/>
+        <!-- Amount to offset the touch Y coordinate by, for bias correction.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension" name="tcg_verticalCorrection"/>
+        <!-- Layout resource for popup keyboards.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_popupLayout"/>
+        <!-- {@deprecated Copy this definition into your own application project.} -->
+        <attr format="color" name="tcg_shadowColor"/>
+        <!-- {@deprecated Copy this definition into your own application project.} -->
+        <attr format="float" name="tcg_shadowRadius"/>
+    </declare-styleable>
+    <declare-styleable name="TcgKeyboard">
+        <!-- Default width of a key, in pixels or percentage of display width.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension|fraction" name="tcg_keyWidth"/>
+        <!-- Default height of a key, in pixels or percentage of display width.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension|fraction" name="tcg_keyHeight"/>
+        <!-- Default horizontal gap between keys.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension|fraction" name="tcg_horizontalGap"/>
+        <!-- Default vertical gap between rows of keys.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="dimension|fraction" name="tcg_verticalGap"/>
+    </declare-styleable>
+    <declare-styleable name="TcgTheme">
+        <!-- Default background dim amount when a menu, dialog, or something similar pops up. -->
+        <attr format="float" name="tcg_backgroundDimAmount"/>
+    </declare-styleable>
+    <declare-styleable name="Tcg_Keyboard_Key">
+        <!-- The unicode value or comma-separated values that this key outputs.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="integer|string" name="tcg_codes"/>
+        <!-- The XML keyboard layout of any popup keyboard.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_popupKeyboard"/>
+        <!-- The characters to display in the popup keyboard.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="string" name="tcg_popupCharacters"/>
+        <!-- Key edge flags.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr name="tcg_keyEdgeFlags">
+            <!-- Key is anchored to the left of the keyboard.
+                 {@deprecated Copy this definition into your own application project.} -->
+            <flag name="left" value="1"/>
+            <!-- Key is anchored to the right of the keyboard.
+                 {@deprecated Copy this definition into your own application project.} -->
+            <flag name="right" value="2"/>
+        </attr>
+        <!-- Whether this is a modifier key such as Alt or Shift.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="boolean" name="tcg_isModifier"/>
+        <!-- Whether this is a toggle key.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="boolean" name="tcg_isSticky"/>
+        <!-- Whether long-pressing on this key will make it repeat.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="boolean" name="tcg_isRepeatable"/>
+        <!-- The icon to show in the popup preview.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_iconPreview"/>
+        <!-- The string of characters to output when this key is pressed.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="string" name="tcg_keyOutputText"/>
+        <!-- The label to display on the key.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="string" name="tcg_keyLabel"/>
+        <!-- The icon to display on the key instead of the label.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="keyIcon"/>
+        <!-- Mode of the keyboard. If the mode doesn't match the
+             requested keyboard mode, the key will be skipped.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr name="tcg_keyboardMode"/>
+    </declare-styleable>
+    <declare-styleable name="Tcg_Keyboard_Row">
+        <!-- Row edge flags.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr name="tcg_rowEdgeFlags">
+            <!-- Row is anchored to the top of the keyboard.
+             {@deprecated Copy this definition into your own application project.} -->
+            <flag name="top" value="4"/>
+            <!-- Row is anchored to the bottom of the keyboard.
+             {@deprecated Copy this definition into your own application project.} -->
+            <flag name="bottom" value="8"/>
+        </attr>
+        <!-- Mode of the keyboard. If the mode doesn't match the
+             requested keyboard mode, the row will be skipped.
+             {@deprecated Copy this definition into your own application project.} -->
+        <attr format="reference" name="tcg_keyboardMode"/>
+    </declare-styleable>
+
+    <declare-styleable name="DLKeyboard">
+        <attr name="dl_keyboard_code" format="integer" />
+    </declare-styleable>
+
+    <style name="antong_virtual_dialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

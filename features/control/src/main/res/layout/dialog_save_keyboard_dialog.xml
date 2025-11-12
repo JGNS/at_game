@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_70_black">
+
+    <com.noober.background.view.BLConstraintLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:bl_corners_radius="16dp"
+        app:bl_solid_color="#807B7B7B"
+        app:bl_stroke_color="@color/color_40_white"
+        app:bl_stroke_width="1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="w,400:230"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.7467"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tv_save_keyboard_config_title"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@mipmap/img_dialog_mobileirdc_child_dialog_title_small_bg"
+            android:gravity="center"
+            android:text="保存配置"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            app:layout_constraintDimensionRatio="304:36"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_close_dialog"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="12dp"
+            android:src="@mipmap/img_delete_local_keyboard"
+            app:layout_constraintBottom_toBottomOf="@id/tv_save_keyboard_config_title"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_percent="0.1"
+            app:layout_constraintTop_toTopOf="@id/tv_save_keyboard_config_title" />
+
+        <View
+            android:id="@+id/diver_center"
+            android:layout_width="1dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@color/color_18_white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_save_keyboard_config_title" />
+
+        <TextView
+            android:id="@+id/tv_my_keyboard_config_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="12dp"
+            android:text="我的配置"
+            android:textColor="@color/color_60_white"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_save_keyboard_config_title" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_keyboard"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/diver_center"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_my_keyboard_config_title" />
+
+        <TextView
+            android:id="@+id/tv_my_keyboard_config_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="12dp"
+            android:text="配置名称"
+            android:textColor="@color/color_60_white"
+            android:textSize="11sp"
+            app:layout_constraintStart_toEndOf="@id/diver_center"
+            app:layout_constraintTop_toBottomOf="@id/tv_save_keyboard_config_title" />
+
+        <com.noober.background.view.BLFrameLayout
+            android:id="@+id/layout_edit_keyboard_name"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            app:bl_corners_radius="4dp"
+            app:bl_solid_color="@color/color_13_white"
+            app:bl_stroke_color="@color/color_30_white"
+            app:bl_stroke_width="1dp"
+            app:layout_constraintDimensionRatio="h,140:26"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/diver_center"
+            app:layout_constraintTop_toBottomOf="@id/tv_my_keyboard_config_name">
+
+            <EditText
+                android:id="@+id/edit_keyboard_name"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@null"
+                android:hint="请输入配置名称"
+                android:inputType="text"
+                android:maxLines="1"
+                android:textColor="@color/white"
+                android:textColorHint="#B9B9B9"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </com.noober.background.view.BLFrameLayout>
+
+        <TextView
+            android:id="@+id/tv_my_keyboard_category_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="12dp"
+            android:text="分类"
+            android:textColor="@color/color_60_white"
+            android:textSize="11sp"
+            app:layout_constraintStart_toEndOf="@id/diver_center"
+            app:layout_constraintTop_toBottomOf="@id/layout_edit_keyboard_name" />
+
+        <com.noober.background.view.BLFrameLayout
+            android:id="@+id/layout_edit_category"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="16dp"
+            app:bl_corners_radius="4dp"
+            app:bl_solid_color="@color/color_13_white"
+            app:bl_stroke_color="@color/color_30_white"
+            app:bl_stroke_width="1dp"
+            app:layout_constraintDimensionRatio="h,140:26"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/diver_center"
+            app:layout_constraintTop_toBottomOf="@id/tv_my_keyboard_category_title">
+
+            <TextView
+                android:id="@+id/layout_edit_category_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="16dp"
+                android:textColor="@color/color_60_white"
+                android:textSize="11sp" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginEnd="4dp"
+                android:src="@mipmap/icon_upload_keyboard_category_more" />
+        </com.noober.background.view.BLFrameLayout>
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/tv_define"
+            android:layout_width="wrap_content"
+            android:layout_height="31dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:paddingHorizontal="25dp"
+            android:text="确定"
+            android:textColor="@color/color_0d"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:bl_corners_radius="16dp"
+            app:bl_solid_color="#F9DD4A"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tv_upload"
+            app:layout_constraintStart_toEndOf="@id/diver_center" />
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/tv_upload"
+            android:layout_width="wrap_content"
+            android:layout_height="31dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:paddingHorizontal="25dp"
+            android:text="上传"
+            android:textColor="@color/color_0d"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:bl_corners_radius="16dp"
+            app:bl_solid_color="#F9DD4A"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/tv_define" />
+
+        <androidx.constraintlayout.widget.Group
+            android:id="@+id/group_upload"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            app:constraint_referenced_ids="tv_my_keyboard_category_title,tv_upload,layout_edit_category" />
+
+    </com.noober.background.view.BLConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

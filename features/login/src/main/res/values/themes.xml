@@ -1,0 +1,12 @@
+<resources>
+
+    <style name="Theme.ActivityDialogStyle" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/color_d4fff3</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@color/color_d4fff3</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

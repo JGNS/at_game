@@ -1,0 +1,2 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file('antong_v1.2.33.1_20251111170205.aar'))

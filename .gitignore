@@ -1,0 +1,12 @@
+*/.gradle/
+*/.kotlin/
+*/build/
+.gradle/
+.idea/
+/LocalAAR/AnTongSDK/build/
+/LocalAAR/HaimaCloudGame/build/
+/LocalAAR/KuaiShouPackage/build/
+/LocalAAR/NetConnectClient/build/
+/LocalAAR/PangleAds/build/
+/LocalAAR/QQLogin/build/
+/LocalAAR/ShanYan/build/

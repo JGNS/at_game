@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_keyboard_base"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical">
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_line_feed"
+            app:dl_keyboard_code="@integer/key_line_feed" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="q" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="w" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="e" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="r" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="t" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="y" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="u" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="i" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="o" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="p" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="7" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="8" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="9" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_language"
+            app:dl_keyboard_code="@integer/key_language" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="a" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="s" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="d" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="f" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="g" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="h" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="j" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="k" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="l" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_press_key_delete"
+            app:dl_keyboard_code="@integer/key_delete" />
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="4" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="5" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="6" />
+
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_shift"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_capital"
+            app:dl_keyboard_code="@integer/key_capital" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_symbol"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="符"
+            app:dl_keyboard_code="@integer/key_symbol" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="z" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="x" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="c" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="v" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="b" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="n" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="m" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:layout_weight="14.0"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="@string/dl_key_confirm"
+            app:dl_keyboard_code="@integer/key_confirm" />
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="1" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="2" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="3" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/LLKeyboardBaseRowContainer">
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_bg_function"
+            android:text="输入法"
+            app:dl_keyboard_code="@integer/key_input" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            android:id="@+id/kb_win"
+            style="@style/KBBase"
+            android:background="@drawable/dl_key_win"
+            app:dl_keyboard_code="@integer/key_win" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:layout_weight="49.0"
+            android:text="@string/dl_key_spacing"
+            app:dl_keyboard_code="@integer/key_spacing" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="\@"
+            app:dl_keyboard_code="@integer/key_at" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="."
+            app:dl_keyboard_code="@integer/key_point" />
+
+        <View
+            android:layout_width="0.0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="0" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text="www."
+            app:dl_keyboard_code="@integer/key_www_point" />
+
+        <com.cloudpc.tcrgui.textkeyboard.Keyboard
+            style="@style/KBBase"
+            android:text=".com"
+            app:dl_keyboard_code="@integer/key_point_com" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.antong.keyboard.keyboard.Keyboard xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:tcg_horizontalGap="0.5208%"
+    app:tcg_keyHeight="8.3333%"
+    app:tcg_keyWidth="9.1145%"
+    app:tcg_verticalGap="1.8518%">
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="49"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyEdgeFlags="left"
+            app:tcg_keyLabel="1"
+            app:tcg_verticalGap="2.7778%" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="50"
+            app:tcg_keyLabel="2" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="51"
+            app:tcg_keyLabel="3" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="52"
+            app:tcg_keyLabel="4" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="53"
+            app:tcg_keyLabel="5" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="54"
+            app:tcg_keyLabel="6" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="55"
+            app:tcg_keyLabel="7" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="56"
+            app:tcg_keyLabel="8" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="57"
+            app:tcg_keyLabel="9" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="48"
+            app:tcg_keyEdgeFlags="right"
+            app:tcg_keyLabel="0" />
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="81"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyEdgeFlags="left"
+            app:tcg_keyLabel="Q" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="87"
+            app:tcg_keyLabel="W" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="69"
+            app:tcg_keyLabel="E" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="82"
+            app:tcg_keyLabel="R" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="84"
+            app:tcg_keyLabel="T" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="89"
+            app:tcg_keyLabel="Y" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="85"
+            app:tcg_keyLabel="U" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="73"
+            app:tcg_keyLabel="I" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="79"
+            app:tcg_keyLabel="O" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="80"
+            app:tcg_keyEdgeFlags="right"
+            app:tcg_keyLabel="P" />
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="9004"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyEdgeFlags="left"
+            app:tcg_keyLabel="符号"
+            app:tcg_keyTextSize="10sp" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="65"
+            app:tcg_keyLabel="A" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="83"
+            app:tcg_keyLabel="S" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="68"
+            app:tcg_keyLabel="D" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="70"
+            app:tcg_keyLabel="F" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="71"
+            app:tcg_keyLabel="G" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="72"
+            app:tcg_keyLabel="H" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="74"
+            app:tcg_keyLabel="J" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="75"
+            app:tcg_keyLabel="K" />
+
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="76"
+            app:tcg_keyEdgeFlags="right"
+            app:tcg_keyLabel="L" />
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="20"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyEdgeFlags="left"
+            app:tcg_keyLabel="小/大" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="90"
+            app:tcg_keyLabel="Z" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="88"
+            app:tcg_keyLabel="X" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="67"
+            app:tcg_keyLabel="C" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="86"
+            app:tcg_keyLabel="V" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="66"
+            app:tcg_keyLabel="B" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="78"
+            app:tcg_keyLabel="N" />
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="77"
+            app:tcg_keyLabel="M" />
+
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="8"
+            app:tcg_keyEdgeFlags="right"
+            app:tcg_keyWidth="18.75%" />
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+    <com.antong.keyboard.keyboard.Keyboard.Row
+        app:tcg_rowEdgeFlags="bottom"
+        app:tcg_verticalGap="2.7778%">
+
+        <!-- 游戏按钮 -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="9003"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyBackground="@drawable/tcg_kb_middlekey_selector"
+            app:tcg_keyEdgeFlags="left" />
+
+        <!-- 切换输入法 -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="9006"
+            app:tcg_keyLabel="中/英"
+            app:tcg_keyWidth="18.75%" />
+
+        <!-- space -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="32"
+            app:tcg_keyBackground="@drawable/tcg_kb_space_selector"
+            app:tcg_keyLabel="空格"
+            app:tcg_keyWidth="38.0208%" />
+
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="37"
+            app:tcg_keyBackground="@drawable/tcg_kb_left_selector"
+            app:tcg_keyWidth="4.3229%p" />
+
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="39"
+            app:tcg_keyBackground="@drawable/tcg_kb_left_selector"
+            app:tcg_keyWidth="4.3229%p" />
+
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="13"
+            app:tcg_keyEdgeFlags="right"
+            app:tcg_keyLabel="确定"
+            app:tcg_keyWidth="18.75%" />
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+</com.antong.keyboard.keyboard.Keyboard>

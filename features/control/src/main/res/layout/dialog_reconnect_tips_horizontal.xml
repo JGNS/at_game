@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.noober.background.view.BLConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="270dp"
+    android:layout_height="250dp"
+    android:layout_gravity="center"
+    app:bl_corners_radius="10dp"
+    app:bl_solid_color="#DDE9F6">
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@mipmap/open_member_dialog_top_bg"
+        android:gravity="center"
+        android:scaleType="fitXY"
+        android:text="温馨提示"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintDimensionRatio="570:78"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.noober.background.view.BLTextView
+        android:id="@+id/tv_tips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_223146"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.noober.background.view.BLTextView
+        android:id="@+id/btn_cancel"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="7.5dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="取消"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        app:bl_corners_radius="17.5dp"
+        app:bl_solid_color="@color/color_46576db"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btn_reconnect"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.noober.background.view.BLTextView
+        android:id="@+id/btn_reconnect"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="7.5dp"
+        android:layout_marginEnd="7.5dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="重新连接"
+        android:textColor="@color/color_35"
+        android:textSize="12sp"
+        app:bl_corners_radius="17.5dp"
+        app:bl_solid_color="@color/color_f9d64a"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btn_restart_game"
+        app:layout_constraintStart_toEndOf="@id/btn_cancel"
+        app:layout_goneMarginEnd="15dp" />
+
+    <com.noober.background.view.BLTextView
+        android:id="@+id/btn_restart_game"
+        android:layout_width="0dp"
+        android:layout_height="30dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="重启游戏"
+        android:textColor="@color/color_35"
+        android:textSize="12sp"
+        android:visibility="gone"
+        app:bl_corners_radius="17.5dp"
+        app:bl_solid_color="@color/color_f9d64a"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_reconnect" />
+
+</com.noober.background.view.BLConstraintLayout>

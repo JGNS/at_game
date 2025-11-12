@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/item_root"
+    android:layout_width="65dp"
+    android:layout_height="37dp"
+    app:cardCornerRadius="3dp"
+    app:rippleColor="@android:color/transparent"
+    app:strokeColor="@color/color_6def79"
+    app:strokeWidth="1dp">
+
+    <ImageView
+        android:id="@+id/image_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY" />
+</com.google.android.material.card.MaterialCardView>

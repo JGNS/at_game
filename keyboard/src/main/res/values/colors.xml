@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="color_5_black">#0d000000</color>
+    <color name="color_8_black">#14000000</color>
+    <color name="color_10_black">#1a000000</color>
+    <color name="color_16_black">#29000000</color>
+    <color name="color_14_black">#24000000</color>
+    <color name="color_17_black">#2B000000</color>
+    <color name="color_20_black">#2C000000</color>
+    <color name="color_30_black">#4D000000</color>
+    <color name="color_36_black">#5C000000</color>
+    <color name="color_50_black">#80000000</color>
+    <color name="color_55_black">#8C000000</color>
+    <color name="color_60_black">#99000000</color>
+    <color name="color_70_black">#B3000000</color>
+    <color name="color_75_black">#BF000000</color>
+    <color name="color_80_black">#CC000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dl_key_preview_text_color">#FF2390F9</color>
+    <color name="dl_keyboard_bg">#99212121</color>
+    <color name="dl_key_normal">#99383838</color>
+
+    <color name="dl_key_press">#992390f9</color>
+
+    <color name="dl_key_function_normal">#99303030</color>
+    <color name="dl_key_function_stroke">#FF6F6F6F</color>
+</resources>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.antong.keyboard.keyboard.Keyboard xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:tcg_horizontalGap="0.5208%"
+    app:tcg_keyHeight="11.2037%"
+    app:tcg_keyWidth="10.2083%"
+    app:tcg_verticalGap="1.3889%">
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="190"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyEdgeFlags="left"
+            app:tcg_keyLabel="@string/char_46" />                             <!-- . -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="50"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_64" />  <!-- @ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="192"
+            app:tcg_keyLabel="@string/char_96" />                            <!-- ` -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="192"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_126" /> <!-- ~ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="49"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_33" />  <!-- ! -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="52"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_36" />  <!-- $ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="53"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_37" />  <!-- % -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="54"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_94" />  <!-- ^ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="55"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_38" />  <!-- & -->
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="56"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_42" />                     <!-- * -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="57"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_40" />  <!-- ( -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="48"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_41" />  <!-- ) -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="189"
+            app:tcg_keyLabel="@string/char_45" />                           <!-- - -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="189"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_95" /> <!-- _ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="187"
+            app:tcg_keyLabel="@string/char_61" />                           <!-- = -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="187"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_43" /> <!-- + -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="219"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_123" />                          <!-- { -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="221"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_125" />                          <!-- } -->
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="219"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_keyLabel="@string/char_91" />              <!-- [ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="221"
+            app:tcg_keyLabel="@string/char_93" />                           <!-- ] -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="186"
+            app:tcg_keyLabel="@string/char_59" />                           <!-- ; -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="220"
+            app:tcg_keyLabel="@string/char_92" />                           <!-- \ -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="220"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_124" /><!-- | -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="186"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_58" /> <!-- : -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="222"
+            app:tcg_keyLabel="@string/char_39" />                           <!-- ' -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="8"
+            app:tcg_keyEdgeFlags="right"
+            app:tcg_keyWidth="20.9375%" />     <!-- backspace -->
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+
+    <com.antong.keyboard.keyboard.Keyboard.Row>
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="222"
+            app:tcg_horizontalGap="2.0833%p"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_34" />                      <!-- " -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="51"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_35" />  <!-- # -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="188"
+            app:tcg_keyLabel="@string/char_44" />                           <!-- " -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="188"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_60" /> <!-- < -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="190"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_62" /> <!-- > -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="191"
+            app:tcg_keyLabel="@string/char_47" /> <!-- / -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="191"
+            app:tcg_isModifier="true"
+            app:tcg_keyLabel="@string/char_63" /> <!-- ? -->
+        <com.antong.keyboard.keyboard.Keyboard.Key
+            app:tcg_codes="9005"
+            app:tcg_keyLabel="返回"
+            app:tcg_keyWidth="20.9375%" />
+    </com.antong.keyboard.keyboard.Keyboard.Row>
+</com.antong.keyboard.keyboard.Keyboard>

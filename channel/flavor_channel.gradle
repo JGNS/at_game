@@ -1,0 +1,22 @@
+apply plugin: 'com.tencent.vasdolly'
+
+channel {
+    //指定渠道文件
+    channelFile = file("${project.rootDir}/channel/app_channel.txt")
+    //多渠道包的输出目录，默认为new File(project.buildDir,"channel")
+    outputDir = new File(project.buildDir, "vasdollyChannel")
+    //多渠道包的命名规则，默认为：${appName}-${versionName}-${versionCode}-${flavorName}-${buildType}-${buildTime}
+    apkNameFormat = '${flavorName}'
+//    apkNameFormat = '${flavorName}-${versionName}-${versionCode}-${buildTime}'
+    //快速模式：生成渠道包时不进行校验（速度可以提升10倍以上，默认为false）
+    fastMode = false
+    //buildTime的时间格式，默认格式：yyyyMMdd-HHmmss
+    buildTimeDateFormat = 'yyyyMMdd-HH:mm:ss'
+    //低内存模式（仅针对V2签名，默认为false）：只把签名块、中央目录和EOCD读取到内存，不把最大头的内容块读取到内存，在手机上合成APK时，可以使用该模式
+    lowMemory = false
+}
+
+dependencies {
+    //多渠道
+    // api 'com.tencent.vasdolly:helper:3.0.6'
+}

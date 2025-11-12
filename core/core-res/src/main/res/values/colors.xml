@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FFFFFF</color>
+    <color name="colorPrimaryDark">#FFFFFF</color>
+    <color name="colorAccent">#FFFFFF</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="color_0d">#FF0D0D0D</color>
+    <color name="color_87">#FF878787</color>
+    <color name="color_f7f8fa">#FFF7F8FA</color>
+
+    <color name="color_5_black">#0d000000</color>
+    <color name="color_8_black">#14000000</color>
+    <color name="color_10_black">#1a000000</color>
+    <color name="color_16_black">#29000000</color>
+    <color name="color_14_black">#24000000</color>
+    <color name="color_17_black">#2B000000</color>
+    <color name="color_20_black">#2C000000</color>
+    <color name="color_30_black">#4D000000</color>
+    <color name="color_36_black">#5C000000</color>
+    <color name="color_50_black">#80000000</color>
+    <color name="color_55_black">#8C000000</color>
+    <color name="color_60_black">#99000000</color>
+    <color name="color_70_black">#B3000000</color>
+    <color name="color_75_black">#BF000000</color>
+    <color name="color_80_black">#CC000000</color>
+
+    <color name="color_0_white">#00FFFFFF</color>
+    <color name="color_5_white">#0DFFFFFF</color>
+    <color name="color_8_white">#14FFFFFF</color>
+    <color name="color_10_white">#1AFFFFFF</color>
+    <color name="color_16_white">#29FFFFFF</color>
+    <color name="color_11_white">#1CFFFFFF</color>
+    <color name="color_12_white">#1FFFFFFF</color>
+    <color name="color_13_white">#21FFFFFF</color>
+    <color name="color_14_white">#24FFFFFF</color>
+    <color name="color_18_white">#2EFFFFFF</color>
+    <color name="color_20_white">#2CFFFFFF</color>
+    <color name="color_21_white">#36FFFFFF</color>
+    <color name="color_24_white">#3DFFFFFF</color>
+    <color name="color_25_white">#40FFFFFF</color>
+    <color name="color_30_white">#4DFFFFFF</color>
+    <color name="color_32_white">#51FFFFFF</color>
+    <color name="color_36_white">#5CFFFFFF</color>
+    <color name="color_40_white">#66FFFFFF</color>
+    <color name="color_45_white">#73FFFFFF</color>
+    <color name="color_50_white">#80FFFFFF</color>
+    <color name="color_55_white">#8CFFFFFF</color>
+    <color name="color_60_white">#99FFFFFF</color>
+    <color name="color_65_white">#A6FFFFFF</color>
+    <color name="color_70_white">#B3FFFFFF</color>
+    <color name="color_75_white">#BFFFFFFF</color>
+    <color name="color_80_white">#CCFFFFFF</color>
+    <color name="color_90_white">#E6FFFFFF</color>
+
+    <color name="red">#FFFF0000</color>
+    <color name="transparent">#00000000</color>
+    <color name="color_464646">#464646</color>
+    <color name="color_d4fff3">#D4FFF3</color>
+    <color name="color_translucence">#90000000</color>
+    <color name="color_f7f7f7">#F7F7F7</color>
+    <color name="color_353535">#FF353535</color>
+    <color name="color_646464">#FF646464</color>
+    <color name="color_6dd400">#6DD400</color>
+
+    <color name="color_00D38E">#00D38E</color>
+    <color name="color_F7DC00">#F7DC00</color>
+    <color name="color_FF2D2D">#FF2D2D</color>
+    <color name="color_9FABBB">#9FABBB</color>
+    <color name="color_636D7B">#636D7B</color>
+    <color name="color_223146">#223146</color>
+    <color name="color_F5D69F">#F5D69F</color>
+    <color name="color_fbb02d">#FBB02D</color>
+    <color name="color_dde9f6">#DDE9F6</color>
+    <color name="color_46576d">#46576D</color>
+    <color name="color_f9d64a">#F9D64A</color>
+
+    <color name="color_35">#353535</color>
+    <color name="color_626a75">#626A75</color>
+    <color name="color_f9dd4a">#F9DD4A</color>
+    <color name="color_f8">#F8F8F8</color>
+    <color name="color_3c">#3C3C3C</color>
+
+    <color name="color_f6">#F6F6F6</color>
+    <color name="color_744409">#744409</color>
+    <color name="color_d19626">#D19626</color>
+    <color name="color_60">#606060</color>
+
+    <color name="color_64">#646464</color>
+    <color name="color_f7b500">#F7B500</color>
+    <color name="color_ffd321">#FFD321</color>
+
+    <color name="color_9e">#9E9E9E</color>
+    <color name="color_1c">#1C1C1C</color>
+    <color name="color_f83131">#F83131</color>
+    <color name="color_fa6400">#FA6400</color>
+    <color name="color_f3f6f9">#F3F6F9</color>
+    <color name="color_3b66f1">#3B66F1</color>
+    <color name="color_11a282">#FF11A282</color>
+
+    <color name="color_46576db">#46576D</color>
+    <color name="color_888888">#888888</color>
+
+    <color name="color_50_7b">#807b7b7b</color>
+    <color name="color_00daab">#00DAAB</color>
+    <color name="color_6def79">#6DEF79</color>
+    <color name="color_747579">#747579</color>
+
+    <color name="color_20_f7f8fa">#26F7F8FA</color>
+    <color name="color_aeaeae">#AEAEAE</color>
+    <color name="color_8f8f91">#8F8F91</color>
+    <color name="color_b2b2b2">#B2B2B2</color>
+    <color name="color_202125">#202125</color>
+    <color name="color_0d0d0d">#0D0D0D</color>
+</resources>

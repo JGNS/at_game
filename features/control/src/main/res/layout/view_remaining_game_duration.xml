@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/remaining_game_duration_area"
+    android:layout_width="wrap_content"
+    android:layout_height="30dp"
+    android:layout_marginTop="15dp">
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:orientation="horizontal"
+        app:bl_corners_radius="6dp"
+        app:bl_solid_color="#E6223146">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@mipmap/connected_for_more_than_30_minutes_bg"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="剩余游戏时长:"
+                android:textColor="#88939E"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/remaining_game_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="26dp"
+                android:ellipsize="end"
+                android:lines="1"
+                android:textColor="@color/color_f9d64a"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/remaining_game_duration_recharge"
+                android:layout_width="40dp"
+                android:layout_height="19dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:lines="1"
+                android:text="充值"
+                android:textColor="#BCC9D6"
+                android:textSize="10sp"
+                app:bl_corners_radius="5dp"
+                app:bl_solid_color="#4C6981" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/remaining_game_duration_close"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:scaleType="center"
+        android:src="@mipmap/connected_for_more_than_30_minutes_close" />
+</LinearLayout>

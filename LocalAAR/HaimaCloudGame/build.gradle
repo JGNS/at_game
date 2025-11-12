@@ -1,0 +1,2 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file('saas-sdk-master-6.4.9-5c28a8ea.aar'))

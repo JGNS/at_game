@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="key_capital">-1</integer>
+    <integer name="key_confirm">-4</integer>
+    <integer name="key_delete">-5</integer>
+
+    <integer name="key_line_feed">-1001</integer>
+    <integer name="key_language">-1020</integer>
+    <integer name="key_symbol">-1002</integer>
+    <integer name="key_input">-1007</integer>
+    <integer name="key_win">-1004</integer>
+
+    <integer name="key_spacing">32</integer>
+
+    <!--  @  -->
+    <integer name="key_at">-1014</integer>
+    <!--  .  -->
+    <integer name="key_point">-1015</integer>
+    <!--  www.  -->
+    <integer name="key_www_point">-1005</integer>
+    <!--  .com  -->
+    <integer name="key_point_com">-1006</integer>
+
+    <!--  `  -->
+    <integer name="key_symbol_1">-2001</integer>
+    <!--  ~  -->
+    <integer name="key_symbol_2">-2002</integer>
+    <!--  !  -->
+    <integer name="key_symbol_3">-2003</integer>
+    <!--  @  -->
+    <integer name="key_symbol_4">96</integer>
+    <!--  #  -->
+    <integer name="key_symbol_5">-2005</integer>
+    <!--  ?  -->
+    <integer name="key_symbol_6">-2031</integer>
+    <!--  %  -->
+    <integer name="key_symbol_7">-2007</integer>
+    <!--  中/英  -->
+    <integer name="key_symbol_8">-1016</integer>
+    <!--  ^  -->
+    <integer name="key_symbol_9">-2008</integer>
+    <!--  &  -->
+    <integer name="key_symbol_10">-2009</integer>
+    <!--  *  -->
+    <integer name="key_symbol_11">-2010</integer>
+    <!--  (  -->
+    <integer name="key_symbol_12">-2011</integer>
+    <!--  )  -->
+    <integer name="key_symbol_13">-2012</integer>
+    <!--  -  -->
+    <integer name="key_symbol_14">-2013</integer>
+    <!--  =  -->
+    <integer name="key_symbol_15">-2014</integer>
+    <!--  _  -->
+    <integer name="key_symbol_16">-2015</integer>
+    <!--  +  -->
+    <integer name="key_symbol_17">-2016</integer>
+    <!--  [  -->
+    <integer name="key_symbol_18">-2017</integer>
+    <!--    ]-->
+    <integer name="key_symbol_19">-2018</integer>
+    <!--    {-->
+    <integer name="key_symbol_20">-2019</integer>
+    <!--    }-->
+    <integer name="key_symbol_21">-2020</integer>
+    <!--  \\  -->
+    <integer name="key_symbol_22">-2021</integer>
+    <!--  |  -->
+    <integer name="key_symbol_23">-2022</integer>
+    <!--  ;  -->
+    <integer name="key_symbol_24">-2023</integer>
+    <!--  :  -->
+    <integer name="key_symbol_25">-2024</integer>
+    <!--  '  -->
+    <integer name="key_symbol_26">-2026</integer>
+    <!--  &quot; 转义后是"  -->
+    <integer name="key_symbol_27">-2027</integer>
+    <!--  ,  -->
+    <integer name="key_symbol_28">-2032</integer>
+    <!--  .  -->
+    <integer name="key_symbol_29">-2033</integer>
+    <!--  &lt; 转义后是<  -->
+    <integer name="key_symbol_30">-2028</integer>
+    <!--  >  -->
+    <integer name="key_symbol_31">-2029</integer>
+    <!--  /  -->
+    <integer name="key_symbol_32">-2030</integer>
+    <!--  $  -->
+    <integer name="key_symbol_33">-2006</integer>
+
+    <!--  ←  -->
+    <integer name="key_symbol_2034">-2034</integer>
+    <!--  →  -->
+    <integer name="key_symbol_2035">-2035</integer>
+    <!--  ↑  -->
+    <integer name="key_symbol_2036">-2036</integer>
+    <!--  ↓  -->
+    <integer name="key_symbol_2037">-2037</integer>
+
+    <!--  ESC  -->
+    <integer name="key_symbol_3001">-3001</integer>
+    <!--  CTRL(L)  -->
+    <integer name="key_symbol_3002">-3002</integer>
+    <!--  CTRL(R)  -->
+    <integer name="key_symbol_3003">-3003</integer>
+    <!--  SHIFT(L)  -->
+    <integer name="key_symbol_3004">-3004</integer>
+    <!--  SHIFT(R)  -->
+    <integer name="key_symbol_3005">-3005</integer>
+    <!--  ALT(L)  -->
+    <integer name="key_symbol_3006">-3006</integer>
+    <!--  ALT(R)  -->
+    <integer name="key_symbol_3007">-3007</integer>
+
+    <!--  WIN  -->
+    <integer name="key_symbol_3009">-3009</integer>
+    <!--  HOME  -->
+    <integer name="key_symbol_3010">-3010</integer>
+    <!--  END  -->
+    <integer name="key_symbol_3011">-3011</integer>
+    <!--  PRTSC  -->
+    <integer name="key_symbol_3012">-3012</integer>
+    <!--  SCRLK  -->
+    <integer name="key_symbol_3013">-3013</integer>
+    <!--  PAUSE  -->
+    <integer name="key_symbol_3014">-3014</integer>
+    <!--  INS  -->
+    <integer name="key_symbol_3015">-3015</integer>
+    <!--  DEL  -->
+    <integer name="key_symbol_3016">-3016</integer>
+    <!--  PGUP  -->
+    <integer name="key_symbol_3017">-3017</integer>
+    <!--  PGDN  -->
+    <integer name="key_symbol_3018">-3018</integer>
+    <!--  F1  -->
+    <integer name="key_symbol_F1">-3019</integer>
+    <!--  F2  -->
+    <integer name="key_symbol_F2">-3020</integer>
+    <integer name="key_symbol_F3">-3021</integer>
+    <integer name="key_symbol_F4">-3022</integer>
+    <integer name="key_symbol_F5">-3023</integer>
+    <integer name="key_symbol_F6">-3024</integer>
+    <integer name="key_symbol_F7">-3025</integer>
+    <integer name="key_symbol_F8">-3026</integer>
+    <integer name="key_symbol_F9">-3027</integer>
+    <integer name="key_symbol_F10">-3028</integer>
+    <integer name="key_symbol_F11">-3029</integer>
+    <integer name="key_symbol_F12">-3030</integer>
+
+    <!--  TAB  -->
+    <integer name="key_symbol_tab">-1009</integer>
+
+    <integer name="key_symbol_1018">-1018</integer>
+    <integer name="key_symbol_language">-1016</integer>
+    <!--  上翻  -->
+    <integer name="key_upturning">-1010</integer>
+    <!--  下翻  -->
+    <integer name="key_page_down">-1011</integer>
+    <integer name="key_symbol_return">-1017</integer>
+
+    <integer name="key_win_back">-1019</integer>
+
+    <integer name="key_unknow">-10000</integer>
+
+    <integer name="key_symbol_q">99999</integer>
+
+</resources>

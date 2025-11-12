@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_0d"
+    tools:context=".GameDetailActivity">
+
+    <FrameLayout
+        android:id="@+id/tool_bar_layout"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:elevation="1dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:scaleType="center"
+            android:src="@mipmap/img_game_detail_back" />
+
+        <TextView
+            android:id="@+id/tv_game_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text=""
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="16dp"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toTopOf="@id/layout_bottom_control"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tool_bar_layout">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:id="@+id/rl_iv_game_icon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/iv_game_icon"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="10dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/tvTag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="16dp"
+                    android:background="@drawable/bg_corner_tag"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="2dp"
+                    android:text="用户"
+                    android:textColor="@android:color/white"
+                    android:textSize="12sp" />
+
+            </RelativeLayout>
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view_input"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal"
+                android:overScrollMode="never"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/rl_iv_game_icon" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_view_tags"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:overScrollMode="never"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/recycler_view_input" />
+            <!--            <androidx.constraintlayout.widget.ConstraintLayout-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="0dp"-->
+            <!--                android:orientation="vertical"-->
+            <!--                android:paddingHorizontal="15dp"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@id/iv_game_icon"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toEndOf="@id/iv_game_icon"-->
+            <!--                app:layout_constraintTop_toTopOf="@id/iv_game_icon">-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@+id/tv_game_name"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:ellipsize="end"-->
+            <!--                    android:maxLines="1"-->
+            <!--                    android:textColor="@color/white"-->
+            <!--                    android:textSize="25sp"-->
+            <!--                    android:textStyle="bold"-->
+            <!--                    app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                    app:layout_constraintStart_toStartOf="parent"-->
+            <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+
+            <!--                <TextView-->
+            <!--                    android:id="@+id/tv_game_introduction1"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginTop="10dp"-->
+            <!--                    android:ellipsize="end"-->
+            <!--                    android:maxLines="1"-->
+            <!--                    android:textColor="#8F8F91"-->
+            <!--                    android:textSize="12sp"-->
+            <!--                    app:layout_constraintStart_toStartOf="parent"-->
+            <!--                    app:layout_constraintTop_toBottomOf="@id/tv_game_name" />-->
+
+            <!--                <androidx.recyclerview.widget.RecyclerView-->
+            <!--                    android:id="@+id/recycler_view_tags"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_gravity="bottom"-->
+            <!--                    android:layout_marginBottom="5dp"-->
+            <!--                    android:orientation="horizontal"-->
+            <!--                    android:overScrollMode="never"-->
+            <!--                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+            <!--                    app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                    app:layout_constraintStart_toStartOf="parent" />-->
+            <!--            </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+            <!--            <com.noober.background.view.BLConstraintLayout-->
+            <!--                android:id="@+id/layout_game_mall"-->
+            <!--                android:layout_width="345dp"-->
+            <!--                android:layout_height="70dp"-->
+            <!--                android:layout_marginTop="20dp"-->
+            <!--                android:visibility="gone"-->
+            <!--                app:bl_corners_radius="10dp"-->
+            <!--                app:bl_solid_color="#243A26"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/recycler_view_input">-->
+
+            <!--                <LinearLayout-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginStart="15dp"-->
+            <!--                    android:orientation="vertical"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+            <!--                    app:layout_constraintStart_toStartOf="parent"-->
+            <!--                    app:layout_constraintTop_toTopOf="parent">-->
+
+            <!--                    <TextView-->
+            <!--                        android:layout_width="wrap_content"-->
+            <!--                        android:layout_height="wrap_content"-->
+            <!--                        android:text="STEAM游戏账号"-->
+            <!--                        android:textColor="#FFFFFF"-->
+            <!--                        android:textSize="15sp"-->
+            <!--                        android:textStyle="bold" />-->
+
+            <!--                    <Space-->
+            <!--                        android:layout_width="wrap_content"-->
+            <!--                        android:layout_height="5dp" />-->
+
+            <!--                    <TextView-->
+            <!--                        android:layout_width="wrap_content"-->
+            <!--                        android:layout_height="wrap_content"-->
+            <!--                        android:text="官方正版・超低折扣"-->
+            <!--                        android:textColor="#6DEF79"-->
+            <!--                        android:textSize="11sp" />-->
+            <!--                </LinearLayout>-->
+
+            <!--                <com.noober.background.view.BLTextView-->
+            <!--                    android:id="@+id/btn_buy_game"-->
+            <!--                    android:layout_width="wrap_content"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:layout_marginEnd="15dp"-->
+            <!--                    android:paddingHorizontal="22dp"-->
+            <!--                    android:paddingVertical="5.5dp"-->
+            <!--                    android:text="购买"-->
+            <!--                    android:textColor="#6DEF79"-->
+            <!--                    android:textStyle="bold"-->
+            <!--                    app:bl_corners_radius="16dp"-->
+            <!--                    app:bl_stroke_color="#6DEF79"-->
+            <!--                    app:bl_stroke_width="1dp"-->
+            <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+            <!--                    app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                    app:layout_constraintTop_toTopOf="parent" />-->
+            <!--            </com.noober.background.view.BLConstraintLayout>-->
+
+            <!--            <com.zhpan.bannerview.BannerViewPager-->
+            <!--                android:id="@+id/banner_view_pager"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="195dp"-->
+            <!--                android:layout_marginTop="20dp"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/layout_game_mall" />-->
+
+            <!--            <androidx.recyclerview.widget.RecyclerView-->
+            <!--                android:id="@+id/recycler_view_image"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="5dp"-->
+            <!--                android:overScrollMode="never"-->
+            <!--                android:paddingHorizontal="15dp"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/banner_view_pager" />-->
+
+            <!--            <com.gamexigua.watermelon.detail.ui.view.ReadMoreTextView-->
+            <!--                android:id="@+id/tv_game_introduction2"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:paddingHorizontal="15dp"-->
+            <!--                android:paddingTop="15dp"-->
+            <!--                android:paddingBottom="20dp"-->
+            <!--                android:textColor="#8D8D8D"-->
+            <!--                android:textSize="12sp"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@id/recycler_view_image"-->
+            <!--                app:readMoreColor="#8D8D8D"-->
+            <!--                app:readMoreMaxLine="5"-->
+            <!--                app:readMoreText="@string/read_more" />-->
+            <FrameLayout
+                android:id="@+id/desc_container"
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:gravity="center"
+                android:paddingBottom="30dp"
+                android:layout_marginTop="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/recycler_view_tags" />
+
+            <FrameLayout
+                android:id="@+id/express_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="30dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/desc_container" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <com.noober.background.view.BLConstraintLayout
+        android:id="@+id/layout_bottom_control"
+        android:layout_width="0dp"
+        android:layout_height="77dp"
+        android:background="@color/color_0d"
+        android:elevation="30dp"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="15dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/btn_fast_play"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="立即开玩"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:visibility="visible"
+            app:bl_corners_radius="24dp"
+            app:bl_solid_color="@color/color_6def79"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/btn_reconnect"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginEnd="15dp"
+            android:gravity="center"
+            android:text="重连"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:bl_corners_radius="24dp"
+            app:bl_solid_color="@color/color_6def79"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btn_logout"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@color/black" />
+
+        <com.noober.background.view.BLTextView
+            android:id="@+id/btn_logout"
+            android:layout_width="120dp"
+            android:layout_height="0dp"
+            android:gravity="center"
+            android:text="注销"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:visibility="gone"
+            app:bl_corners_radius="24dp"
+            app:bl_solid_color="@color/white"
+            app:bl_stroke_color="@color/black"
+            app:bl_stroke_width="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btn_reconnect"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:background="@color/black" />
+
+    </com.noober.background.view.BLConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
